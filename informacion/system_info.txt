@@ -1,0 +1,123 @@
+========== FASTFETCH DE FEDERICO A ==========
+                             ....
+              .',:clooo:  .:looooo:.
+           .;looooooooc  .oooooooooo'
+        .;looooool:,''.  :ooooooooooc
+       ;looool;.         'oooooooooo,
+      ;clool'             .cooooooc.  ,,
+         ...                ......  .:oo,
+  .;clol:,.                        .loooo'
+ :ooooooooo,                        'ooool
+'ooooooooooo.                        loooo.
+'ooooooooool                         coooo.
+ ,loooooooc.                        .loooo.
+   .,;;;'.                          ;ooooc
+       ...                         ,ooool.
+    .cooooc.              ..',,'.  .cooo.
+      ;ooooo:.           ;oooooooc.  :l.
+       .coooooc,..      coooooooooo.
+         .:ooooooolc:. .ooooooooooo'
+           .':loooooo;  ,oooooooooc
+               ..';::c'  .;loooo:'[1G[19A[47Cvagrant@linux-practica-ameratte
+[47C-------------------------------
+[47COS: Ubuntu 22.04.5 LTS (Jammy Jellyfish) x86_64
+[47CHost: VirtualBox (1.2)
+[47CKernel: Linux 5.15.0-161-generic
+[47CUptime: 34 mins
+[47CPackages: 606 (dpkg), 3 (snap)
+[47CShell: bash 5.1.16
+[47CTerminal: 
+[47CCPU: AMD Ryzen 5 9600X (2) @ 3.90 GHz
+[47CGPU: InnoTek Systemberatung GmbH VirtualBox Graphics Adapter
+[47CMemory: 355.41 MiB / 1.92 GiB (18%)
+[47CSwap: Disabled
+[47CDisk (/): 2.11 GiB / 38.70 GiB (5%) - ext4
+[47CLocal IP (enp0s3): 10.0.2.15/24
+[47CLocale: C.UTF-8
+[47C
+[47C[40m   [41m   [42m   [43m   [44m   [45m   [46m   [47m   [m
+[47C[100m   [101m   [102m   [103m   [104m   [105m   [106m   [107m   [m
+
+
+========== FASTFETCH DE FEDERICO B ==========
+                             ....
+              .',:clooo:  .:looooo:.
+           .;looooooooc  .oooooooooo'
+        .;looooool:,''.  :ooooooooooc
+       ;looool;.         'oooooooooo,
+      ;clool'             .cooooooc.  ,,
+         ...                ......  .:oo,
+  .;clol:,.                        .loooo'
+ :ooooooooo,                        'ooool
+'ooooooooooo.                        loooo.
+'ooooooooool                         coooo.
+ ,loooooooc.                        .loooo.
+   .,;;;'.                          ;ooooc
+       ...                         ,ooool.
+    .cooooc.              ..',,'.  .cooo.
+      ;ooooo:.           ;oooooooc.  :l.
+       .coooooc,..      coooooooooo.
+         .:ooooooolc:. .ooooooooooo'
+           .':loooooo;  ,oooooooooc
+               ..';::c'  .;loooo:'[1G[19A[47Cvagrant@linux-practica-ameratte
+[47C-------------------------------
+[47COS: Ubuntu 22.04.5 LTS (Jammy Jellyfish) x86_64
+[47CHost: VirtualBox (1.2)
+[47CKernel: Linux 5.15.0-161-generic
+[47CUptime: 34 mins
+[47CPackages: 606 (dpkg), 3 (snap)
+[47CShell: bash 5.1.16
+[47CTerminal: 
+[47CCPU: AMD Ryzen 5 9600X (2) @ 3.90 GHz
+[47CGPU: InnoTek Systemberatung GmbH VirtualBox Graphics Adapter
+[47CMemory: 355.40 MiB / 1.92 GiB (18%)
+[47CSwap: Disabled
+[47CDisk (/): 2.11 GiB / 38.70 GiB (5%) - ext4
+[47CLocal IP (enp0s3): 10.0.2.15/24
+[47CLocale: C.UTF-8
+[47C
+[47C[40m   [41m   [42m   [43m   [44m   [45m   [46m   [47m   [m
+[47C[100m   [101m   [102m   [103m   [104m   [105m   [106m   [107m   [m
+
+
+========== FASTFETCH DE FEDERICO C ==========
+                             ....
+              .',:clooo:  .:looooo:.
+           .;looooooooc  .oooooooooo'
+        .;looooool:,''.  :ooooooooooc
+       ;looool;.         'oooooooooo,
+      ;clool'             .cooooooc.  ,,
+         ...                ......  .:oo,
+  .;clol:,.                        .loooo'
+ :ooooooooo,                        'ooool
+'ooooooooooo.                        loooo.
+'ooooooooool                         coooo.
+ ,loooooooc.                        .loooo.
+   .,;;;'.                          ;ooooc
+       ...                         ,ooool.
+    .cooooc.              ..',,'.  .cooo.
+      ;ooooo:.           ;oooooooc.  :l.
+       .coooooc,..      coooooooooo.
+         .:ooooooolc:. .ooooooooooo'
+           .':loooooo;  ,oooooooooc
+               ..';::c'  .;loooo:'[1G[19A[47Cvagrant@linux-practica-ameratte
+[47C-------------------------------
+[47COS: Ubuntu 22.04.5 LTS (Jammy Jellyfish) x86_64
+[47CHost: VirtualBox (1.2)
+[47CKernel: Linux 5.15.0-161-generic
+[47CUptime: 34 mins
+[47CPackages: 606 (dpkg), 3 (snap)
+[47CShell: bash 5.1.16
+[47CTerminal: 
+[47CCPU: AMD Ryzen 5 9600X (2) @ 3.90 GHz
+[47CGPU: InnoTek Systemberatung GmbH VirtualBox Graphics Adapter
+[47CMemory: 355.39 MiB / 1.92 GiB (18%)
+[47CSwap: Disabled
+[47CDisk (/): 2.11 GiB / 38.70 GiB (5%) - ext4
+[47CLocal IP (enp0s3): 10.0.2.15/24
+[47CLocale: C.UTF-8
+[47C
+[47C[40m   [41m   [42m   [43m   [44m   [45m   [46m   [47m   [m
+[47C[100m   [101m   [102m   [103m   [104m   [105m   [106m   [107m   [m
+
+
