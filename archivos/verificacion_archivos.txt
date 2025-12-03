@@ -1,0 +1,26 @@
+========== VERIFICACIÓN DE ARCHIVOS - AMERATTE ==========
+Estructura de directorios creada:
+/mnt/lvm_storage_ameratte
+/mnt/lvm_storage_ameratte/respaldos
+/mnt/lvm_storage_ameratte/lost+found
+/mnt/lvm_storage_ameratte/temporal
+/mnt/lvm_storage_ameratte/proyectos
+/mnt/lvm_storage_ameratte/proyectos/activos
+/mnt/lvm_storage_ameratte/proyectos/archivados
+
+Archivos en cada directorio:
+-rw-rw-r-- 1 vagrant equipotrabajo 27 Dec  3 23:30 /mnt/lvm_storage_ameratte/respaldos/documento_10.txt
+-rw-rw-r-- 1 vagrant equipotrabajo 27 Dec  3 23:30 /mnt/lvm_storage_ameratte/respaldos/documento_09.txt
+-rw-rw-r-- 1 vagrant equipotrabajo 27 Dec  3 23:29 /mnt/lvm_storage_ameratte/temporal/documento_02.txt
+-rw-rw-r-- 1 vagrant equipotrabajo 27 Dec  3 23:29 /mnt/lvm_storage_ameratte/temporal/documento_01.txt
+-rw-rw-r-- 1 vagrant equipotrabajo 27 Dec  3 23:29 /mnt/lvm_storage_ameratte/temporal/documento_03.txt
+-rw-rw-r-- 1 vagrant equipotrabajo 27 Dec  3 23:29 /mnt/lvm_storage_ameratte/temporal/documento_04.txt
+-rw-rw-r-- 1 vagrant equipotrabajo 27 Dec  3 23:29 /mnt/lvm_storage_ameratte/temporal/documento_05.txt
+-rw-rw-r-- 1 vagrant equipotrabajo 27 Dec  3 23:30 /mnt/lvm_storage_ameratte/proyectos/activos/documento_02.txt
+-rw-rw-r-- 1 vagrant equipotrabajo 27 Dec  3 23:30 /mnt/lvm_storage_ameratte/proyectos/activos/documento_01.txt
+-rw-rw-r-- 1 vagrant equipotrabajo 27 Dec  3 23:30 /mnt/lvm_storage_ameratte/proyectos/activos/documento_03.txt
+-rw-rw-r-- 1 vagrant equipotrabajo 27 Dec  3 23:30 /mnt/lvm_storage_ameratte/proyectos/activos/documento_04.txt
+-rw-rw-r-- 1 vagrant equipotrabajo 27 Dec  3 23:30 /mnt/lvm_storage_ameratte/proyectos/activos/documento_05.txt
+-rw-rw-r-- 1 vagrant equipotrabajo 27 Dec  3 23:29 /mnt/lvm_storage_ameratte/proyectos/archivados/documento_08.txt
+-rw-rw-r-- 1 vagrant equipotrabajo 27 Dec  3 23:29 /mnt/lvm_storage_ameratte/proyectos/archivados/documento_06.txt
+-rw-rw-r-- 1 vagrant equipotrabajo 27 Dec  3 23:29 /mnt/lvm_storage_ameratte/proyectos/archivados/documento_07.txt
