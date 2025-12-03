@@ -1,0 +1,20 @@
+========== VERIFICACIÓN DE PERMISOS - AMERATTE ==========
+Archivos en mi directorio personal:
+total 16
+drwxrwxr-x  2 vagrant vagrant 4096 Dec  3 23:04 .
+drwxr-x--- 11 vagrant vagrant 4096 Dec  3 23:03 ..
+-rw-------  1 vagrant vagrant   28 Dec  3 23:03 privado.txt
+-rw-r--r--  1 vagrant vagrant   29 Dec  3 23:04 publico.txt
+
+Archivos en directorio colaborativo:
+
+Información del grupo equipotrabajo:
+equipotrabajo:x:1005:estudiante1,estudiante2,estudiante3,vagrant
+
+Archivos en directorio colaborativo:
+
+Archivos en directorio colaborativo:
+total 8
+drwxrwx---  2 root equipotrabajo 4096 Dec  3 23:05 .
+drwxrwxrwt 12 root root          4096 Dec  3 23:05 ..
+
