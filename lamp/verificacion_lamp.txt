@@ -1,0 +1,55 @@
+========== VERIFICACIÓN SERVIDOR LAMP - AMERATTE ==========
+=== VERSIONES INSTALADAS ===
+Server version: Apache/2.4.52 (Ubuntu)
+Server built:   2025-08-11T12:10:10
+mysql  Ver 8.0.44-0ubuntu0.22.04.1 for Linux on x86_64 ((Ubuntu))
+PHP 8.1.2-1ubuntu2.22 (cli) (built: Jul 15 2025 12:11:22) (NTS)
+Copyright (c) The PHP Group
+Zend Engine v4.1.2, Copyright (c) Zend Technologies
+    with Zend OPcache v8.1.2-1ubuntu2.22, Copyright (c), by Zend Technologies
+
+=== ESTADO DE SERVICIOS ===
+● apache2.service - The Apache HTTP Server
+     Loaded: loaded (/lib/systemd/system/apache2.service; enabled; vendor preset: enabled)
+     Active: active (running) since Thu 2025-12-04 01:08:40 UTC; 3min 56s ago
+       Docs: https://httpd.apache.org/docs/2.4/
+   Main PID: 18584 (apache2)
+      Tasks: 6 (limit: 2307)
+     Memory: 10.4M
+        CPU: 39ms
+     CGroup: /system.slice/apache2.service
+             ├─18584 /usr/sbin/apache2 -k start
+             ├─18585 /usr/sbin/apache2 -k start
+             ├─18586 /usr/sbin/apache2 -k start
+             ├─18587 /usr/sbin/apache2 -k start
+             ├─18588 /usr/sbin/apache2 -k start
+             └─18589 /usr/sbin/apache2 -k start
+
+Dec 04 01:08:40 linux-practica-ameratte systemd[1]: Starting The Apache HTTP Server...
+Dec 04 01:08:40 linux-practica-ameratte apachectl[18583]: AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 127.0.3.1. Set the 'ServerName' directive globally to suppress this message
+Dec 04 01:08:40 linux-practica-ameratte systemd[1]: Started The Apache HTTP Server.
+
+● mysql.service - MySQL Community Server
+     Loaded: loaded (/lib/systemd/system/mysql.service; enabled; vendor preset: enabled)
+     Active: active (running) since Thu 2025-12-04 01:05:22 UTC; 7min ago
+   Main PID: 10970 (mysqld)
+     Status: "Server is operational"
+      Tasks: 39 (limit: 2307)
+     Memory: 365.5M
+        CPU: 4.987s
+     CGroup: /system.slice/mysql.service
+             └─10970 /usr/sbin/mysqld
+
+Dec 04 01:05:21 linux-practica-ameratte systemd[1]: Starting MySQL Community Server...
+Dec 04 01:05:22 linux-practica-ameratte systemd[1]: Started MySQL Community Server.
+
+=== PUERTOS EN ESCUCHA ===
+
+=== ARCHIVOS WEB CREADOS ===
+total 24
+drwxr-xr-x 2 www-data www-data 4096 Dec  4 01:11 .
+drwxr-xr-x 3 root     root     4096 Dec  4 01:04 ..
+-rwxr-xr-x 1 www-data www-data 5669 Dec  4 01:10 index.html
+-rwxr-xr-x 1 www-data www-data   20 Dec  4 01:11 info.php
+-rwxr-xr-x 1 www-data www-data  397 Dec  4 01:11 test_db.php
+
