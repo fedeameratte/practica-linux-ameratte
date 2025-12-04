@@ -1,0 +1,46 @@
+========== VERIFICACIÓN CONTENEDORES - AMERATTE ==========
+=== IP DE LA VM ===
+10.0.2.15 192.168.0.19 172.17.0.1 172.18.0.1 fd17:625c:f037:2:7a:37ff:fe06:ab39 2800:810:5d8:774:8992:50ea:4d59:396b 2800:810:5d8:774:a00:27ff:fe7b:23f4 
+
+=== CONTENEDORES EN EJECUCIÓN ===
+CONTAINER ID   IMAGE                    COMMAND                  CREATED          STATUS         PORTS                                         NAMES
+ca25ff7be0ca   grafana/grafana:latest   "/run.sh"                11 minutes ago   Up 5 minutes   0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp   grafana-practica
+774e648a55ba   prom/prometheus:latest   "/bin/prometheus --c…"   11 minutes ago   Up 5 minutes   0.0.0.0:9090->9090/tcp, [::]:9090->9090/tcp   prometheus-practica
+d03ae3f738b4   nginx:alpine             "/docker-entrypoint.…"   11 minutes ago   Up 5 minutes   0.0.0.0:8081->80/tcp, [::]:8081->80/tcp       nginx-practica
+0a1d4022fc41   grafana/loki:latest      "/usr/bin/loki -conf…"   11 minutes ago   Up 5 minutes   0.0.0.0:3100->3100/tcp, [::]:3100->3100/tcp   loki-practica
+1d7a8ece23ab   redis:alpine             "docker-entrypoint.s…"   11 minutes ago   Up 5 minutes   0.0.0.0:6379->6379/tcp, [::]:6379->6379/tcp   redis-practica
+557706a753b2   postgres:alpine          "docker-entrypoint.s…"   11 minutes ago   Up 5 minutes   0.0.0.0:5432->5432/tcp, [::]:5432->5432/tcp   postgres-practica
+
+=== ESTADO DE DOCKER-COMPOSE ===
+       Name                      Command               State                    Ports                  
+-------------------------------------------------------------------------------------------------------
+grafana-practica      /run.sh                          Up      0.0.0.0:3000->3000/tcp,:::3000->3000/tcp
+loki-practica         /usr/bin/loki -config.file ...   Up      0.0.0.0:3100->3100/tcp,:::3100->3100/tcp
+nginx-practica        /docker-entrypoint.sh ngin ...   Up      0.0.0.0:8081->80/tcp,:::8081->80/tcp    
+postgres-practica     docker-entrypoint.sh postgres    Up      0.0.0.0:5432->5432/tcp,:::5432->5432/tcp
+prometheus-practica   /bin/prometheus --config.f ...   Up      0.0.0.0:9090->9090/tcp,:::9090->9090/tcp
+redis-practica        docker-entrypoint.sh redis ...   Up      0.0.0.0:6379->6379/tcp,:::6379->6379/tcp
+
+=== REDES DE DOCKER ===
+NETWORK ID     NAME                      DRIVER    SCOPE
+633d069bc96a   bridge                    bridge    local
+7540dab71573   contenedores_monitoring   bridge    local
+1abd32aa6fb4   host                      host      local
+5f0f0859a5b3   none                      null      local
+
+=== VOLÚMENES DE DOCKER ===
+DRIVER    VOLUME NAME
+local     2bf371f2e946f9bb75c4a21f9a1d29ee260e987448ff2dbfb5a62e265174fe84
+local     24c05e9d58de6c39d9485405a06cfc0e83954ff4ea904a7f29ce244c91e5a6a7
+local     26ac76c8ae5591b1c30e3ff63bec238c4d20e354526ce9eb4e1e94683cc93417
+local     29d4c028baeaf4c435574c27014f3568be0f4394d9becfd614a382b7b4943519
+local     51e79fbe0a7fef3cb8ec9a3a8bea3b47a736877dcad3cb0164092e47785fce4a
+local     2570e88db506706414980dcb230769c41c2840a504217026e8e5809b4de3decb
+local     2690a3c09f615f26912316da4054dbcdd2be16185c176f67327fef4fdb1c6337
+local     8240a60662b454aaabccb98d11d6b78e263c189343ec2a5216900709b7e2046f
+local     8989e7c68289ae65a0c762ca1208bba2331f9239382a3155e7e258016b80c67e
+local     af3dd0b9eb306d5f7057c081dbf43ec4b32557c6274366e3899352558b9b899b
+local     contenedores_grafana-storage
+local     d2dcdfe7227963cc62a9a86aa993ee53774e4d5037817e6276b68a3c0e9032c9
+local     e4df2c307fc2d92cfa206937fc2fc6bba1797421588fe4830c74f05c0392fd93
+

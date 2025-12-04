@@ -1,0 +1,41 @@
+========== ERRORES ENCONTRADOS - AMERATTE ==========
+
+1) ERROR: Volumen no declarado
+--------------------------------
+ERROR: Named volume "grafana-data:/var/lib/grafana:rw" is used in service "grafana" but no declaration was found in the volumes section.
+
+Causa:
+El servicio 'grafana' usaba el volumen 'grafana-data', pero en la sección 'volumes:' estaba declarado 'grafana-storage'. Los nombres no coincidían.
+
+Solución:
+Unifiqué los nombres para que coincidan correctamente entre el servicio y la sección de volúmenes.
+
+
+2) ERROR: Red no definida
+--------------------------------
+ERROR: Service "redis" uses an undefined network "monitoring-network".
+
+Causa:
+Redis estaba configurado para usar la red 'monitoring-network', pero la red definida realmente era 'monitoring'. El nombre no existía.
+
+Solución:
+Reemplacé 'monitoring-network' por 'monitoring' en el servicio redis.
+
+
+3) ERROR EN PROMETHEUS — Target inválido
+--------------------------------
+El target 'nginx:9113' aparece como DOWN en la interfaz de Prometheus.
+
+Causa:
+Nginx (imagen nginx:alpine) no expone métricas por defecto ni escucha en el puerto 9113. Ese puerto corresponde a un 'nginx-prometheus-exporter', que no está incluido en el docker-compose.
+
+Solución:
+Comenté el job de Nginx en el archivo prometheus.yml:
+
+# - job_name: 'nginx'
+#   static_configs:
+#     - targets: ['nginx:9113']
+
+Esto elimina el target inválido y evita que Prometheus marque el servicio como DOWN.
+
+=========================================================
